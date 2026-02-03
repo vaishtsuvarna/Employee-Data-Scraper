@@ -51,4 +51,4 @@ if selected:
         df[selected].to_csv('clean_employees.csv', index=False)
         print("SAVED! Check clean_employees.csv")
 else:
-    print("👋 No columns selected")
+    print("No columns selected")
